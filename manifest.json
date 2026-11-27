@@ -4,13 +4,18 @@
   "version": "1.0.0",
   "description": "Adds current status updates to the INPOL dashboard.",
   "icons": {
-    "48": "assets/icon.png",
-    "96": "assets/icon.png",
-    "128": "assets/icon.png"
+    "48": "assets/icon-48.png",
+    "96": "assets/icon-96.png",
+    "128": "assets/icon-128.png"
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "inpol-statuses-updates@example.invalid"
+      "id": "inpol-statuses-updates@example.invalid",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
     }
   },
   "permissions": [],

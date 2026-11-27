@@ -3,6 +3,7 @@ dist/
 build/
 .web-ext/
 coverage/
+/data/
 *.xpi
 
 *.log

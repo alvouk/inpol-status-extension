@@ -5,7 +5,7 @@ Make the INPOL dashboard easier to follow. This Firefox extension adds a
 activity into one clear place.
 
 <p align="center">
-  <img src="data/new_logo_pink.png" alt="INPOL Statuses and Updates" width="640">
+  <img src="assets/new_logo_pink.png" alt="INPOL Statuses and Updates" width="640">
 </p>
 
 ## Features

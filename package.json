@@ -1,0 +1,11 @@
+{
+  "name": "inpol-statuses-updates",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/content/main.ts --bundle --format=iife --target=firefox161 --outfile=dist/content.js",
+    "dev": "esbuild src/content/main.ts --bundle --format=iife --target=firefox161 --sourcemap --outfile=dist/content.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}

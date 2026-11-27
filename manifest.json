@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "INPOL Statuses and Updates",
+  "version": "1.0.0",
+  "description": "Adds current status updates to the INPOL dashboard.",
+  "icons": {
+    "48": "assets/icon.png",
+    "96": "assets/icon.png",
+    "128": "assets/icon.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "inpol-statuses-updates@example.invalid"
+    }
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://inpol.mazowieckie.pl/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/new_logo.png"
+      ],
+      "matches": [
+        "https://inpol.mazowieckie.pl/*"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://inpol.mazowieckie.pl/*"
+      ],
+      "js": [
+        "dist/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

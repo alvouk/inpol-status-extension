@@ -13,6 +13,12 @@ activity into one clear place.
 - See the most recent updates to your active proceedings
 - Keep the INPOL header looking clean with the extension logo
 
+## Example
+
+<p align="center">
+  <img src="assets/statuses-card-example.png" alt="Statuses and Updates card example" width="640">
+</p>
+
 ## Development
 
 Install dependencies:

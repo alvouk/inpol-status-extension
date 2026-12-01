@@ -5,7 +5,8 @@ set -euo pipefail
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 
-OUTPUT="${1:-inpol-statuses-updates.xpi}"
+VERSION="$(node -p "require('./manifest.json').version")"
+OUTPUT="${1:-inpol-statuses-updates-${VERSION}.xpi}"
 if [[ "$OUTPUT" != /* ]]; then
   OUTPUT="$SCRIPT_DIR/$OUTPUT"
 fi

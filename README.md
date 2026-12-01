@@ -11,10 +11,6 @@ activity into one clear place.
 ## Features
 
 - See the most recent updates to your active proceedings
-- Find the newest activity first
-- Hide proceedings that no longer need attention
-- Use your existing INPOL sign-in
-- Read the card in English, Polish, Russian, or Ukrainian
 - Keep the INPOL header looking clean with the extension logo
 
 ## Development
@@ -31,20 +27,14 @@ Build:
 npm run build
 ```
 
-Watch mode:
-
-```bash
-npm run dev
-```
-
 Create an installable `.xpi` package:
 
 ```bash
 ./package.sh
 ```
 
-The package is written to `inpol-statuses-updates.xpi`. You can optionally
-choose a different file name:
+The package is written to `inpol-statuses-updates-<version>.xpi`, using the
+version from `manifest.json`. You can optionally choose a different file name:
 
 ```bash
 ./package.sh my-extension.xpi

@@ -1,7 +1,7 @@
 import type { ActiveProceeding, ProceedingUpdate } from "../types/proceedings";
 import { getSelectedLocale, type SupportedLocale } from "../utils/i18n";
 
-const REQUEST_TIMEOUT_MS = 15_000;
+const REQUEST_TIMEOUT_MS = 60_000;
 const CONCURRENT_REQUESTS = 4;
 
 function unwrapArray(payload: unknown): unknown[] {
